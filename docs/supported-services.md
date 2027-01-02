@@ -62,6 +62,7 @@ Below is an exhaustive list of the free and open-source software for self-hostin
 | [Cap Standalone](https://trycap.dev/guide/standalone/) | Backend of Cap, a POW Captcha | [Link](../components/cap/README.md) |
 | [Changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Website change detection and restock monitoring service | [Link](../components/changedetection/README.md) |
 | [ChiefOnboarding](https://docs.chiefonboarding.com) | Employee onboarding platform | [Link](../components/chiefonboarding/README.md) |
+| [Cinephage](https://github.com/Cinephage/Cinephage) | Movies and TV shows managed in a single application | [Link](../components/cinephage/README.md) |
 | [Cinny](https://github.com/ajbura/cinny) | Web client for Matrix | [Link](../components/cinny/README.md) |
 | [CiviCRM](https://civicrm.org/) | Relationship management for advocacy and non-profit groups | [Link](../components/civicrm/README.md) |
 | [ClickHouse](https://clickhouse.com/) | Column-oriented database for real-time analytical reports | [Link](../components/clickhouse/README.md) |
@@ -73,6 +74,7 @@ Below is an exhaustive list of the free and open-source software for self-hostin
 | [CouchDB](https://couchdb.apache.org/) | Document-oriented NoSQL database which uses JSON to store data | [Link](../components/couchdb/README.md) |
 | [CryptPad](https://cryptpad.org/) | End-to-end encrypted collaborative office suite | [Link](../components/cryptpad/README.md) |
 | [CyberChef](https://github.com/gchq/CyberChef) | Web app for encryption, encoding, compression and data analysis | [Link](../components/cyberchef/README.md) |
+| [Dashbrr](https://github.com/autobrr/dashbrr) | A dashboard for the services of a media stack | [Link](../components/dashbrr/README.md) |
 | [Databasus](https://databasus.com/) | PostgreSQL, MySQL, MariaDB, and MongoDB database backup | [Link](../components/databasus/README.md) |
 | [ddclient](https://ddclient.net/) | Dynamic DNS entries updater | [Link](../components/ddclient/README.md) |
 | [Distribution Registry](https://github.com/distribution/distribution/) | Container image distribution registry | [Link](../components/docker_registry/README.md) |
@@ -119,12 +121,15 @@ Below is an exhaustive list of the free and open-source software for self-hostin
 | [Gotify](https://gotify.net/) | Send and receive messages in real-time per WebSocket | [Link](../components/gotify/README.md) |
 | [GoToSocial](https://gotosocial.org/) | ActivityPub federated microblogging platform | [Link](../components/gotosocial/README.md) |
 | [Grafana](https://grafana.com/) | Web-based tool for visualizing your Prometheus metrics (time-series) | [Link](../components/grafana/README.md) |
+| [Grafana Alloy](https://grafana.com/docs/alloy/latest/) | Agent for collecting and forwarding logs | [Link](../components/alloy/README.md) |
 | [Grafana Loki](https://grafana.com/docs/loki/latest/) | Scalable log aggregation system | [Link](../components/loki/README.md) |
+| [Haben](https://haben.app) | Bookkeeping for German freelancers and small businesses | [Link](../components/haben/README.md) |
 | [Headplane](https://headplane.net/) | Feature-complete Tailscale Web UI for Headscale | [Link](../components/headplane/README.md) |
 | [Headscale](https://headscale.net/) | A Tailscale-compatible control server for managing Tailscale devices | [Link](../components/headscale/README.md) |
 | [Healthchecks](https://healthchecks.io/) | Cron job monitoring solution | [Link](../components/healthchecks/README.md) |
 | [Heimdall](https://heimdall.site/) | Dashboard for web applications | [Link](../components/heimdall/README.md) |
 | [HeyForm](https://github.com/heyform/heyform) | Form builder that lets you create, customize, and automate forms | [Link](../components/heyform/README.md) |
+| [HolyArrs](https://holyarrs.com/) | A single app for shows, movies, music and downloads | [Link](../components/holyarrs/README.md) |
 | [Homarr](https://homarr.dev/) | Dashboard for your applications and services | [Link](../components/homarr/README.md) |
 | [Hubsite](https://github.com/moan0s/hubsite) | A simple, static site that shows an overview of the available services | [Link](../components/hubsite/README.md) |
 | [I hate money](https://github.com/spiral-project/ihatemoney) | Shared budget manager | [Link](../components/ihatemoney/README.md) |
@@ -160,6 +165,7 @@ Below is an exhaustive list of the free and open-source software for self-hostin
 | [MailCatcher](http://mailcatcher.me/) | SMTP server which catches messages and shows them in a web UI | [Link](../components/mailcatcher/README.md) |
 | [MailCrab](https://github.com/tweedegolf/mailcrab) | SMTP test server for development | [Link](../components/mailcrab/README.md) |
 | [Mailpit](https://mailpit.axllent.org/) | Email testing tool & API | [Link](../components/mailpit/README.md) |
+| [Maintainerr](https://maintainerr.info/) | Rule-based cleanup of a media server's library | [Link](../components/maintainerr/README.md) |
 | [MariaDB](https://mariadb.org/) | Relational database server, a fork of MySQL | [Link](../components/mariadb/README.md) |
 | [Matomo](https://matomo.org/) | Web analytics platform | [Link](../components/matomo/README.md) |
 | [Matrix Rooms Search API](https://github.com/etkecc/mrs) | A fully-featured, standalone, Matrix rooms search service | [Link](../components/mrs/README.md) |
@@ -226,6 +232,7 @@ Below is an exhaustive list of the free and open-source software for self-hostin
 | [Prometheus](https://prometheus.io/) | Metrics collection and alerting monitoring solution | [Link](../components/prometheus/README.md) |
 | [Prometheus Alertmanager](https://github.com/prometheus/alertmanager) | Handles alerts sent by the Prometheus server | [Link](../components/prometheus_alertmanager/README.md) |
 | [Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter) | Blackbox probing of HTTP/HTTPS/DNS/TCP/ICMP and gRPC endpoints | [Link](../components/prometheus_blackbox_exporter/README.md) |
+| [Prometheus Nginx Exporter](https://github.com/nginx/nginx-prometheus-exporter) | An Nginx metric exporter for Prometheus | [Link](../components/prometheus_nginx_exporter/README.md) |
 | [Prometheus Node Exporter](https://github.com/prometheus/node_exporter) | Exporter for machine metrics | [Link](../components/prometheus_node_exporter/README.md) |
 | [Prometheus Postgres Exporter](https://github.com/prometheus-community/postgres_exporter) | A PostgreSQL metric exporter for Prometheus | [Link](../components/prometheus_postgres_exporter/README.md) |
 | [Prometheus SSH Exporter](https://github.com/treydock/ssh_exporter) | Prometheus exporter for SSH probes | [Link](../components/prometheus_ssh_exporter/README.md) |
